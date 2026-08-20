@@ -1,0 +1,16 @@
+# File Python cache
+__pycache__/
+
+# File environment
+.env
+
+# Folder virtual environment
+venv/
+
+# File hasil build
+build/
+dist/
+
+# File editor
+.vscode/
+.idea/
